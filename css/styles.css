@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f5f2ee;
+  --text: #1a1a18;
+  --muted: #9a9490;
+  --accent: #c96a3a;
+  --link-bg: #eae6e0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 10vw;
+  gap: 2.5rem;
+}
+
+
+body > div:first-child {
+  border-left: 2px solid var(--accent);
+  padding-left: 1.25rem;
+}
+
+h1 {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+body > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  background: var(--link-bg);
+  border-radius: 6px;
+  width: fit-content;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+  letter-spacing: 0.01em;
+}
+
+a::before {
+  content: '→';
+  color: var(--accent);
+  font-size: 0.85rem;
+  transition: transform 0.2s ease;
+}
+
+a:hover {
+  background: var(--text);
+  color: var(--bg);
+  transform: translateX(4px);
+}
+
+a:hover::before {
+  color: var(--accent);
+  transform: translateX(2px);
+}
+
+img {
+    width: 200px;
+}
